@@ -1,0 +1,14 @@
+.page-container {
+  padding: 20px;
+  text-align: center;
+  background-color: #2b2b2b;
+  min-height: 100vh;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  margin-top: 20px;
+}
